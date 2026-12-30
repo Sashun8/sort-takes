@@ -2,9 +2,11 @@
 
 Sort Takes groups recorded attempts by script line, suggests one take per line and turns a reviewed selection into a captioned vertical rough cut.
 
+![Review sheet from the demo: two attempts at line 1 and one at line 2, best takes outlined in green](examples/demo-sheet.jpg)
+
 ## Install
 
-Use Python 3.12 and FFmpeg with ffprobe, libx264 and AAC. From this directory run
+Use Python 3.10+ and FFmpeg with ffprobe, libx264 and AAC. From this directory run
 
 ```sh
 python3 -m venv .venv
